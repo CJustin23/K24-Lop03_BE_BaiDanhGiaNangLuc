@@ -1,7 +1,7 @@
 # Bài làm CinemaBox – Database + Backend
 
-Họ tên: (điền họ tên của bạn)
-Mã sinh viên: (điền mã sinh viên của bạn)
+Họ tên: Nguyễn Trường An
+Mã sinh viên: B24DTCN181
 Lớp: K24-Lop03
 
 ## Pha 1 (không dùng AI)
